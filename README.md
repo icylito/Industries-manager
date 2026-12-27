@@ -1,7 +1,5 @@
 # Industries Manager
 
-Project page: [yahyafaisal.dev/industries](https://yahyafaisal.dev/industries)
-
 Industries Manager is the table our team keeps of industries: names, sectors, prices and release dates. Everyone edits the same table from the browser, and every change is saved as a version, so if someone deletes the wrong rows on a Tuesday, you can put Monday's table back.
 
 ![The Overview page over 50,000 industries](images/06-overview.png)
